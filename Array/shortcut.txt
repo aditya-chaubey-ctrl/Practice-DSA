@@ -1,0 +1,7 @@
+vector (#include <vector>) — dynamic array ke liye
+
+stack (#include <stack>) — stack ke liye
+
+queue (#include <queue>) — queue ke liye
+
+list (#include <list>) — doubly linked list ke liye
